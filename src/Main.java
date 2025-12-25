@@ -80,7 +80,7 @@ public class Main {
         short day2 = 500;
         int var1 = weight * 1000 / day1;
         int var2 = weight * 1000 / day2;
-        float var3 = weight * 1000 / ((day1 + day2) / 2f);
+        int var3 = (var1 + var2) / 2;
 
         System.out.println("При потери " + day1 + "гр в день для похудения на " + weight + "кг потребуется " + var1 + " дней");
         System.out.println("При потери " + day2 + "гр в день для похудения на " + weight + "кг потребуется " + var2 + " дней");
