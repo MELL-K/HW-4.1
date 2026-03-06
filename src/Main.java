@@ -11,10 +11,13 @@ public class Main {
         System.out.println(smartphon1.equals(smartphon));
         System.out.println(Objects.equals(telephon, smartphon));
 
+
         Product[] productBasket1 = {telephon, smartphon};
         Product[] productBasket2 = {telephon, smartphon1};
+
         Order order = new Order("Nokia", productBasket1);
         Order order1 = new Order("Apple", productBasket2);
+
         System.out.println((order));
         System.out.println(order.equals(order1));
         System.out.println(order1.equals(order));
