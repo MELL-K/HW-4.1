@@ -1,15 +1,22 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+import java.util.Objects;
+
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+        Product telephon = new Product(1, "Nokia 3310", 4000, "Телефон");
+        Product smartphon = new Product(2, "Samsung S23", 25000, "Смартфон");
+        Product smartphon1 = new Product(3, "iPhone 4s", 14000, "Смартфон");
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+        System.out.println(telephon);
+        System.out.println(telephon.equals(smartphon));
+        System.out.println(smartphon1.equals(smartphon));
+        System.out.println(Objects.equals(telephon, smartphon));
+
+        Product[] productBasket1 = {telephon, smartphon};
+        Product[] productBasket2 = {telephon, smartphon1};
+        Order order = new Order("Nokia", productBasket1);
+        Order order1 = new Order("Apple", productBasket2);
+        System.out.println((order));
+        System.out.println(order.equals(order1));
+        System.out.println(order1.equals(order));
     }
 }
